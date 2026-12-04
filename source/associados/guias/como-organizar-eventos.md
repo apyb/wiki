@@ -67,7 +67,7 @@ Ao solicitar movimentação financeira ou recebimento de recursos do exterior, t
     <br>100369
 
 * - Endereço
-  - Rua José Tovasi, 417
+  - Rua José Tovazzi, 417
     <br>Bairro Bela Vista, Caxias do Sul, RS
     <br>95.072-342
 
